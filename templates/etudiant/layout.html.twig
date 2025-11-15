@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %} Modules {% endblock %}</title>
+    {% block stylesheets %}
+     <link rel="stylesheet" href="{{ asset('css/style.css') }}" />
+    {% endblock %}
+</head>
+<body>
+   <h1> Les modules de Tek-up</h1>
+   {% block body %}
+      test
+   {% endblock %}
+</body>
+</html>
